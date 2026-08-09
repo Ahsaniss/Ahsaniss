@@ -206,7 +206,7 @@ const ahsanRaza = {
 
 <!-- TROPHIES -->
 <p align="center">
-  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=Ahsaniss&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&margin-h=4&row=2&column=4" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=Ahsaniss&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&margin-h=4&row=2&column=4" alt="GitHub Trophies" />
 </p>
 
 ---
