@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<style>
+.m{font-family:'JetBrains Mono',Consolas,'Courier New',monospace;font-size:16px}
+.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.show{opacity:0;animation:s .01s forwards}@keyframes s{to{opacity:1}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b24"/><stop offset="1" stop-color="#16123a"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="368" rx="14" fill="url(#g)" stroke="#7c3aed" stroke-opacity=".55"/>
+<path d="M1 15 a14 14 0 0 1 14 -14 H985 a14 14 0 0 1 14 14 V40 H1Z" fill="#1e1a4a"/>
+<circle cx="26" cy="21" r="7" fill="#ff5f57"/><circle cx="48" cy="21" r="7" fill="#febc2e"/><circle cx="70" cy="21" r="7" fill="#28c840"/>
+<text class="m" x="500.0" y="26" fill="#8f8cc0" text-anchor="middle" font-size="13">ahsan@deaimer: ~/research</text>
+<g class="show" style="animation-delay:0.60s"><text class="m" x="24" y="72" fill="#a78bfa">❯</text></g>
+<clipPath id="c0"><rect x="46" y="54" height="24" width="0"><animate attributeName="width" from="0" to="62" begin="0.90s" dur="0.33s" fill="freeze" calcMode="discrete" values="0;10;19;29;38;48;58"/></rect></clipPath>
+<text class="m" x="46" y="72" fill="#ffffff" clip-path="url(#c0)">whoami</text>
+<g class="show" style="animation-delay:1.58s"><text class="m" x="46" y="98" fill="#d8d4ff">Muhammad Ahsan Raza — Software Engineer &amp; AI researcher</text></g>
+<g class="show" style="animation-delay:2.08s"><text class="m" x="24" y="124" fill="#a78bfa">❯</text></g>
+<clipPath id="c2"><rect x="46" y="106" height="24" width="0"><animate attributeName="width" from="0" to="196" begin="2.38s" dur="1.10s" fill="freeze" calcMode="discrete" values="0;10;19;29;38;48;58;67;77;86;96;106;115;125;134;144;154;163;173;182;192"/></rect></clipPath>
+<text class="m" x="46" y="124" fill="#ffffff" clip-path="url(#c2)">cat current_role.txt</text>
+<g class="show" style="animation-delay:3.83s"><text class="m" x="46" y="150" fill="#d8d4ff">Junior Software Engineer @ Deaimer  (Jul 2026 → now)</text></g>
+<g class="show" style="animation-delay:4.33s"><text class="m" x="24" y="176" fill="#a78bfa">❯</text></g>
+<clipPath id="c4"><rect x="46" y="158" height="24" width="0"><animate attributeName="width" from="0" to="119" begin="4.63s" dur="0.66s" fill="freeze" calcMode="discrete" values="0;10;19;29;38;48;58;67;77;86;96;106;115"/></rect></clipPath>
+<text class="m" x="46" y="176" fill="#ffffff" clip-path="url(#c4)">ls research/</text>
+<g class="show" style="animation-delay:5.64s"><text class="m" x="46" y="202" fill="#67e8f9">agent-evaluation/  rl-environments/  test-oracles/  computer-vision/</text></g>
+<g class="show" style="animation-delay:6.14s"><text class="m" x="24" y="228" fill="#a78bfa">❯</text></g>
+<clipPath id="c6"><rect x="46" y="210" height="24" width="0"><animate attributeName="width" from="0" to="446" begin="6.44s" dur="2.53s" fill="freeze" calcMode="discrete" values="0;10;19;29;38;48;58;67;77;86;96;106;115;125;134;144;154;163;173;182;192;202;211;221;230;240;250;259;269;278;288;298;307;317;326;336;346;355;365;374;384;394;403;413;422;432;442"/></rect></clipPath>
+<text class="m" x="46" y="228" fill="#ffffff" clip-path="url(#c6)">python verify.py --agent coding_agent --strict</text>
+<g class="show" style="animation-delay:9.32s"><text class="m" x="46" y="254" fill="#4ade80">✔ sandbox isolated   ✔ oracle independent   ✔ result reproducible</text></g>
+<g class="show" style="animation-delay:9.82s"><text class="m" x="24" y="280" fill="#a78bfa">❯</text></g>
+<clipPath id="c8"><rect x="46" y="262" height="24" width="0"><animate attributeName="width" from="0" to="148" begin="10.12s" dur="0.82s" fill="freeze" calcMode="discrete" values="0;10;19;29;38;48;58;67;77;86;96;106;115;125;134;144"/></rect></clipPath>
+<text class="m" x="46" y="280" fill="#ffffff" clip-path="url(#c8)">echo $NEXT_STEP</text>
+<g class="show" style="animation-delay:11.29s"><text class="m" x="46" y="306" fill="#f0abfc">Research Master's · 2027 — open to supervisors &amp; collaborations</text></g>
+<g class="show" style="animation-delay:11.79s"><text class="m" x="24" y="332" fill="#a78bfa">❯</text><rect class="blink" x="46" y="317" width="10" height="19" fill="#a78bfa"/></g>
+</svg>
