@@ -286,14 +286,14 @@ An AI-powered diabetes assistant with personalised diet plans and health insight
 
 <img src="https://streak-stats.demolab.com?user=Ahsaniss&theme=tokyonight&hide_border=true&background=1A1B27&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" width="96%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahsaniss&bg_color=1a1b27&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true" width="96%" />
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D contribution graph" />
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahsaniss/Ahsaniss/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ahsaniss/Ahsaniss/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Ahsaniss/Ahsaniss/output/github-snake-dark.svg" width="96%" />
+  <source media="(prefers-color-scheme: dark)" srcset="generated/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="generated/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="generated/github-snake-dark.svg" width="96%" />
 </picture>
 
 </div>
